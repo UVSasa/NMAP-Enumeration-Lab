@@ -49,9 +49,7 @@ Explanation:
   - -sn option decalres you want to scan without conducting a port scan
   - -PR option indicates you only want an arp scan
 
-
-![Alt text](/Images/ArpScan.png)
-
+<img width="1680" height="1204" alt="image" src="https://github.com/user-attachments/assets/59dac54e-1d40-49fa-91e6-7f3aade4cae0" />
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------
@@ -121,7 +119,7 @@ Explanation:
 
 In the image below you'll see the Syn, Syn/Ack, and Ack packets completing the tcp handshake for port 22.
 
-![Alt text](/Images/ConnectScan.png)
+<img width="1678" height="1198" alt="image" src="https://github.com/user-attachments/assets/87ddf67b-d386-4439-9d61-130985d514a3" />
 
 
 -------------------------------------------------------------------------------------------------------------------------------------------
@@ -140,9 +138,9 @@ Explanation:
 
 As you can see here, my kali issues a syn packet to both port 22 and 80 and when they respond with syn,ack, my kali immediently closes the connection with a rst unlike the connect scan above.
 
+<img width="1690" height="1158" alt="image" src="https://github.com/user-attachments/assets/4772e912-0f75-4012-a521-3cb5967b0129" />
 
-![Alt text](/Images/SynScan.png)
-    
+  
 -------------------------------------------------------------------------------------------------------------------------------------------
 <h3>3. UDP Scan</h3>
 
@@ -179,11 +177,10 @@ Explanation:
 
 This first image below is an Ack scan when my firewall was off, the second shows when the firewall was on.
 
-![Alt text](/Images/AckScanU.png)
+<img width="1694" height="1212" alt="image" src="https://github.com/user-attachments/assets/e88f319d-ab30-482f-87cc-7eea1ffef598" />
 
 
-
-![Alt text](/Images/AckscanF.png)
+<img width="1692" height="1208" alt="image" src="https://github.com/user-attachments/assets/9a693b4c-7966-46e8-8d83-41ce7e7e33eb" />
 
 
 ------------------------------------------------------------------------------------------------------------------------------------------- 
@@ -205,12 +202,10 @@ Explanation:
 The first image below is what a null scan looked like in wireshark and the second is a Xmas scan.
 
 
-![Alt text](/Images/NullScan.png)
+<img width="1682" height="1212" alt="image" src="https://github.com/user-attachments/assets/af890985-e177-486d-b53a-a5a48883c1cb" />
 
 
-
-
-![Alt text](/Images/XmasScan.png)
+<img width="1686" height="1216" alt="image" src="https://github.com/user-attachments/assets/92667c8b-d8c7-4695-8bec-1aed7f5ee25d" />
 
 
 ------------------------------------------------------------------------------------------------------------------------------------------- 
