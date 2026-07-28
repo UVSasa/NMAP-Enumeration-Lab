@@ -238,3 +238,7 @@ command
 Explanation:
   - Determines if it’s Linux, Windows, etc.
   - Attackers tune exploits to OS, therefore enumerating the OS can lead to knowldge about potential vulnerabilities.
+
+------------------------------------------------------------------------------------------------------------------------------------------
+Other useful nmap scans
+- -sC tells Nmap to run the default NSE (Nmap Scripting Engine) scripts against the target after port scanning. The default scripts (-sC or --script=default) are a curated set of Nmap Scripting Engine (NSE) scripts that are considered safe, useful, and unlikely to disrupt the target. Nmap automatically selects which scripts to run based on the services it discovers during the scan.
